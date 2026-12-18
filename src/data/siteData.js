@@ -175,8 +175,8 @@ export const timeline = [
   },
   {
     date: 'Somewhere in between',
-    title: 'The late-night calls',
-    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, midnight became my favourite time zone.',
+    title: 'Homework that flew by',
+    text: 'Two laptops, one table near the door.',
   },
   {
     date: 'A favourite chapter',
