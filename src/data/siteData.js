@@ -39,7 +39,7 @@ export const person = {
 
 export const sender = {
   name: 'Fin',
-  signature: 'Your Best Friend, Rexon',
+  signature: 'Love you always, Fin',
 };
 
 /* ---------------------------------------------------------------------------
@@ -47,9 +47,9 @@ export const sender = {
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Rajib',
-  date: '19 · 11 · 2026',
-  greeting: `My dearest ${person.name},`,
+  from: 'Ur Boy, Fin',
+  date: '21 · 12 · 2026',
+  greeting: `Sayangkuu ${person.name},`,
   paragraphs: [
     'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
     'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
