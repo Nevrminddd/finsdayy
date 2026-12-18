@@ -28,5 +28,24 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <audio id="bgm" src="/lagu.mp3" loop preload="auto"></audio>
+<script>
+(function(){
+  var a=document.getElementById('bgm');
+  a.volume=0.6;
+  var events=['click','touchstart','keydown','scroll','pointerdown'];
+  function start(){
+    a.play().then(function(){
+      events.forEach(function(e){document.removeEventListener(e,start,true)});
+    }).catch(function(){});
+  }
+  events.forEach(function(e){document.addEventListener(e,start,true)});
+  a.play().catch(function(){});
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden && a.paused) a.play().catch(function(){});
+  });
+  a.addEventListener('ended',function(){a.currentTime=0;a.play()});
+})();
+</script>
   </body>
 </html>
