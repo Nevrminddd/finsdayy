@@ -51,9 +51,9 @@ export const littleLetter = {
   date: '21 · 12 · 2026',
   greeting: `Sayangkuu ${person.name},`,
   paragraphs: [
-    'Di hari ulang tahunmu ini, ada satu hal yang paling ingin Kafi sampaikan: terima kasih. Terima kasih sudah selalu ada di samping Kafi, selalu mendukung Kafi, dan percaya sama Kafi bahkan saat Kafi sendiri ragu. Kehadiranmu bikin hari-hari Kafi terasa lebih ringan dan lebih berarti. Semoga di umur yang baru ini kamu selalu sehat, bahagia, dan semua doamu terkabul. Kafi akan terus ada buat kamu, seperti kamu selalu ada buat Kafi.',
+    'Di hari ulang tahun ini, kafi mau bilang terima kasih. Terima kasih sudah selalu ada di samping Kafi, selalu mendukung Kafi, dan percaya sama Kafi bahkan saat Kafi sendiri ragu. Kehadiran fin bikin hari-hari Kafi terasa lebih ringan dan lebih berarti. Semoga di umur yang baru ini fin selalu sehat, bahagia, dan semua doanya terkabul. Kafi akan terus ada buat fin, kayak fin selalu ada buat Kafi.',
   ],
-  closing: 'Always in your corner,',
+  closing: 'Love u,',
   signature: 'Fin',
   stamp,
 };
