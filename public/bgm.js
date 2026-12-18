@@ -1,32 +1,23 @@
 (function(){
-  var a=document.getElementById('bgm');
-  if(!a) return;
+  var a=new Audio('/lagu.mp3');
+  a.loop=true;
   a.volume=0.6;
-  var ev=['pointerup','click','touchend','keydown'];
+  a.preload='auto';
+
   var btn=document.createElement('button');
   btn.textContent='🎵 Putar lagu';
-  btn.style.position='fixed';
-  btn.style.bottom='16px';
-  btn.style.right='16px';
-  btn.style.zIndex='99999';
-  btn.style.padding='10px 16px';
-  btn.style.border='0';
-  btn.style.borderRadius='999px';
-  btn.style.background='rgba(0,0,0,.6)';
-  btn.style.color='#fff';
-  btn.style.fontSize='14px';
-  btn.style.cursor='pointer';
+  btn.style.cssText='position:fixed;bottom:16px;right:16px;z-index:99999;padding:10px 16px;border:0;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font-size:14px;cursor:pointer;';
+
+  var ev=['pointerup','click','touchend','keydown'];
   function off(){
     ev.forEach(function(e){document.removeEventListener(e,go,true)});
     if(btn.parentNode) btn.parentNode.removeChild(btn);
   }
   function go(){ a.play().then(off).catch(function(){}); }
+
   ev.forEach(function(e){document.addEventListener(e,go,true)});
   btn.addEventListener('click',function(e){e.stopPropagation();go();});
-  a.addEventListener('playing',off);
-  document.body.appendChild(btn);
-  a.addEventListener('ended',function(){a.currentTime=0;a.play();});
-  document.addEventListener('visibilitychange',function(){
-    if(!document.hidden && !a.paused===false && btn.parentNode===null) a.play().catch(function(){});
-  });
+
+  function add(){ document.body.appendChild(btn); }
+  if(document.body) add(); else document.addEventListener('DOMContentLoaded',add);
 })();
