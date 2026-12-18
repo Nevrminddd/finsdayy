@@ -51,12 +51,10 @@ export const littleLetter = {
   date: '21 · 12 · 2026',
   greeting: `Sayangkuu ${person.name},`,
   paragraphs: [
-    'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
-    'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
-    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
+    'Di hari ulang tahunmu ini, ada satu hal yang paling ingin Kafi sampaikan: terima kasih. Terima kasih sudah selalu ada di samping Kafi, selalu mendukung Kafi, dan percaya sama Kafi bahkan saat Kafi sendiri ragu. Kehadiranmu bikin hari-hari Kafi terasa lebih ringan dan lebih berarti. Semoga di umur yang baru ini kamu selalu sehat, bahagia, dan semua doamu terkabul. Kafi akan terus ada buat kamu, seperti kamu selalu ada buat Kafi.',
   ],
   closing: 'Always in your corner,',
-  signature: 'Rajib',
+  signature: 'Fin',
   stamp,
 };
 
