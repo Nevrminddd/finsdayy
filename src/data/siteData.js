@@ -151,7 +151,7 @@ export const memories = [
   {
     title: 'Your main-character era',
     date: `Turning ${person.age}`,
-    caption: 'Glasses on, peace sign up, absolutely unstoppable. The world is yours.',
+    caption: 'The world is yours cantikk.',
     image: '/stickers/cat-glasses.webp',
     imageAlt: 'A cat wearing glasses and a bow',
     imageFit: 'contain',
