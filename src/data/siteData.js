@@ -109,17 +109,17 @@ export const home = {
 
 export const memories = [
   {
-    title: 'The first hello',
+    title: 'The first chat',
     date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into the best part of my days.',
+    caption: 'A chat that quietly turned into the best part of my days.',
     image: person.photo,
     imageAlt: person.photoAlt,
     imageFit: 'cover',
   },
   {
-    title: 'Late-night talks',
-    date: '2 a.m. club',
-    caption: 'Conversations that never felt long enough, even when the sun came up.',
+    title: 'Homework that flew by',
+    date: 'FIRST STUDY DATE',
+    caption: 'The work never really got done, and Kafi did not mind at all. With Fin around, time just felt like it moved too fast.',
     image: mewmew,
     imageAlt: 'A tiny cat holding a heart',
     imageFit: 'contain',
@@ -165,7 +165,7 @@ export const memories = [
 export const timeline = [
   {
     date: 'Day one',
-    title: 'The first hello',
+    title: 'The first chat',
     text: 'One message. No idea that it would become the start of something I would want to remember forever.',
   },
   {
