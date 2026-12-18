@@ -225,11 +225,11 @@ export const reasons = [
 export const wishes = [
   'A year full of soft mornings, good coffee, and zero skipped desserts.',
   'The courage to chase the things that make your eyes light up.',
-  'People who love you loudly, exactly as you are.',
+  'A love that feels like home, even on the hardest days.',
   'A hundred tiny moments that make you feel ridiculously lucky.',
   'Every door you knock on opening into something better than you imagined.',
   'A life that feels as beautiful as the way you make other people feel.',
-  'More laughter than your ribs can handle, and someone always there to catch you.',
+  'A thousand more little dates, warm hugs, and moments with me by your side.',
   'A front-row seat to every dream you have been quietly working toward.',
 ];
 
