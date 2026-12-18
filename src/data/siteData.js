@@ -240,6 +240,6 @@ export const wishes = [
 export const scrapbook = {
   title: 'Our Scrapbook',
   intro:
-    'Some people are made of moments. This is a handful of mine with you — the memories, the tiny milestones, the wishes, and the stickers I could not resist.',
-  footer: 'Made with love, a little bit of code, and far too many stickers.',
+    'Some people are made of moments. This is a handful of mine with you — the memories, the tiny milestones, the wishes',
+  footer: 'Made with love and a little bit of code',
 };
