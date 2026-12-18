@@ -30,15 +30,15 @@ import mewmew from '../assets/mewmew.gif';
 
 export const person = {
   name: 'Fin',
-  shortName: 'Trish',
-  age: 18,
-  birthday: '19 November',
+  shortName: 'Fin',
+  age: 22,
+  birthday: '21 Desember',
   photo: portrait,
-  photoAlt: 'A portrait of Trisha',
+  photoAlt: 'A portrait of Fin',
 };
 
 export const sender = {
-  name: 'Rexon',
+  name: 'Fin',
   signature: 'Your Best Friend, Rexon',
 };
 
