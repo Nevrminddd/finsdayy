@@ -81,14 +81,14 @@ export const bigLetter = {
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
-  'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
-  'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
-  'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
-  'Our messages might travel through wires, but every word you send lands straight in my heart.',
-  'Ever since we met, my heart knew where it wanted to stay — with you, in every soft moment, every smile, every quiet piece of forever.',
-  'You turned an ordinary day into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
-  'Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.',
+  'BUKA KADONYAA, JANGAN LUPA DIPAKE YAA',
+  'LOV U PRETTIEST GIRL',
+  'semoga kita bisa terus bareng, saling jaga, saling support, sampai selamanya.',
+  'semoga semua urusan fin dimudahkan, dan semua hal yang bikin Fin pusing dikasih jalan keluar yang terbaik yaah.',
+  'semoga semua mimpi dan cita-cita Fin satu per satu terwujud yaa. Kafi yakin Fin bisa, dan Kafi bakal jadi orang pertama yang tepuk tangan paling semangatt buat Fin.',
+  'semoga Fin selalu bahagia. Bukan cuma pas lagi ada hal seru, tapi juga di hari-hari biasa. Semoga banyak hal kecil yang bikin Fin senyum yah, soalnya fin cantik banget kalau senyum tuh.',
+  'semoga Fin sehat selalu. Jangan sering begadang, jangan males makan, dan jangan lupa cuci idung ya hshsh. Kafi pengen Fin selalu kuat dan bisa ngejar semua hal yang Fin mau.',
+  'Selamat ulang tahun, Cintaa! Hari ini hari spesial banget, soalnya hari ini dunia kedatangan orang yang Kafi sayanggg.',
 ];
 
 /* ---------------------------------------------------------------------------
