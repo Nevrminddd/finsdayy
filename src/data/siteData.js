@@ -29,7 +29,7 @@ import mewmew from '../assets/mewmew.gif';
  * ------------------------------------------------------------------------ */
 
 export const person = {
-  name: 'Trisha',
+  name: 'Fin',
   shortName: 'Trish',
   age: 18,
   birthday: '19 November',
